@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Arte de la Música</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #fff3e0 0%, #fbe9e7 100%);
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      padding: 16px 24px;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(5px);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #333;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .logo svg {
+      width: 50px;
+      height: 50px;
+    }
+
+    nav {
+      margin-left: auto;
+    }
+
+    nav a {
+      margin-left: 16px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1511376777868-611b54f68947?q=80&w=1600&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 80px 24px;
+      text-align: center;
+      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.5);
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 4vw, 46px);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+      margin-bottom: 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .video-wrap {
+      position: relative;
+      padding-top: 56.25%;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-top: 12px;
+    }
+
+    .video-wrap iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      background: #222;
+      color: white;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER corregido -->
+  <header>
+    <a class="logo" href="#inicio">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+        <path fill="#ef5350" d="M24 8v32a12 12 0 1 0 4 9V20h20V8z"/>
+      </svg>
+      Música
+    </a>
+    <nav>
+      <a href="#historia">Historia</a>
+      <a href="#generos">Géneros</a>
+      <a href="#multimedia">Multimedia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h1>El Arte de la Música</h1>
+    <p>La música es un lenguaje universal que une culturas, transmite emociones y acompaña al ser humano desde tiempos antiguos.</p>
+  </section>
+
+  <main class="container">
+    <section id="historia" class="card">
+      <h2>Historia</h2>
+      <p>La música ha existido desde la prehistoria, comenzando con percusiones y cantos. A lo largo de la historia se desarrollaron sistemas de notación, instrumentos y estilos que dieron origen a la música clásica, popular y contemporánea.</p>
+    </section>
+
+    <section id="generos" class="card">
+      <h2>Géneros Musicales</h2>
+      <ul>
+        <li><a href="clasica.html">Clásica</a></li>
+        <li><a href="jazzi.html">Jazz</a></li>
+        <li><a href="rck.html">Rock</a></li>
+        <li><a href="kpop.html">KPop</a></li>
+        <li><a href="reggaetón.html">Reggaetón</a></li>
+        <li><a href="electronica.html">Electrónica</a></li>
+      </ul>
+      <div id="info-genero" style="margin-top:20px; display:none; padding:10px; background:#f1f1f1; border-radius:8px;"></div>
+    </section>
+
+    <section id="multimedia" class="card">
+      <h2>Galería</h2>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1200&auto=format&fit=crop" alt="Guitarra en escenario">
+        <img src="https://images.unsplash.com/photo-1485579149621-3123dd979885?q=80&w=1200&auto=format&fit=crop" alt="Banda tocando en vivo">
+        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?q=80&w=1200&auto=format&fit=crop" alt="Pianista">
+        <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?q=80&w=1200&auto=format&fit=crop" alt="Vinilos musicales">
+      </div>
+
+      <h2 style="margin-top:24px">Video</h2>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/ktvTqknDobU" title="Video de música" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="contacto" class="card">
+      <h2>Contacto</h2>
+      <p>Para más información sobre teoría y práctica musical visita la <a href="https://es.wikipedia.org/wiki/M%C3%BAsica" target="_blank" rel="noopener noreferrer">página de Wikipedia sobre Música</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    Página de ejemplo sobre música • Creada para Sublime Text • &copy; <span id="year">2025</span>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const listaGeneros = document.querySelectorAll('#generos li');
+    const infoGenero = document.getElementById('info-genero');
+
+    const descripciones = {
+      "Clásica": "La música clásica es un estilo que se desarrolló en Europa occidental y abarca desde el período medieval hasta la música contemporánea académica.",
+      "Jazz": "El jazz es un género musical nacido en EE.UU. que combina ritmos africanos con armonías europeas. Se caracteriza por la improvisación.",
+      "Rock": "El rock es un género nacido en los años 50 que se
